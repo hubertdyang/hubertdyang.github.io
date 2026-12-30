@@ -148,7 +148,7 @@ h3 {
     display: grid;
     grid-template-columns: 1fr clamp(12rem, 30%, 15rem);
     align-items: start;
-    column-gap: clamp(2rem, 5vw * var(--page-scale), 3.5rem);
+    column-gap: clamp(1.75rem, 4.25vw * var(--page-scale), 3rem);
     padding-top: clamp(2.75rem, 4.6vw * var(--page-scale), 3.625rem);
 }
 
@@ -328,7 +328,7 @@ h3 {
     .portrait {
         float: right;
         width: min(30%, 9rem);
-        margin-left: 1.125rem;
+        margin-left: 1rem;
         margin-bottom: 0.5rem;
         aspect-ratio: 1;
     }
