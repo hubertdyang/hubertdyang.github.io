@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 46" fill="none" stroke="#4785ef" stroke-width="1.45" stroke-linejoin="round">
+  <title>Icosahedron</title>
+  <path fill="#eff5ff" d="M22 2 40.19 12.5 40.19 33.5 22 44 3.81 33.5 3.81 12.5Z"/>
+  <path fill="#c5dbff" d="M22 2 33.24 16.51 10.76 16.51Z"/>
+  <path fill="#fdfdfc" d="M10.76 16.51 33.24 16.51 22 35.98Z"/>
+  <path d="M3.81 12.5 10.76 16.51 3.81 33.5 22 35.98 40.19 33.5 33.24 16.51 40.19 12.5M22 35.98V44"/>
+</svg>
